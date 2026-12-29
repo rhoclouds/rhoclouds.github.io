@@ -59,7 +59,9 @@
       <a href="/projects.html">projects</a>
     </nav>
 
-    <div class="content">
+<div class="content">
+  <div class="container">
+
 {% assign regular_posts = site.posts | where_exp: "post", "post.category != 'creative'" %}
 {% assign creative_posts = site.posts | where: "category", "creative" %}
 
