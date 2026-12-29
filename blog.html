@@ -60,119 +60,52 @@
     </nav>
 
     <div class="content">
-      <div class="container">
+{% assign regular_posts = site.posts | where_exp: "post", "post.category != 'creative'" %}
+{% assign creative_posts = site.posts | where: "category", "creative" %}
 
-        {% assign current_year = "now" | date: "%Y" %}
+<div class="listing-archive">
+  <h2 class="listing-title">Posts</h2>
 
-        {% assign regular_posts = site.posts | where_exp: "post", "post.category != 'creative'" %}
-        {% assign creative_posts = site.posts | where: "category", "creative" %}
+  <ul class="post-list">
+    {% for post in regular_posts %}
+      <li>
+        <a href="{{ post.url }}">
+          {{ post.display_title | default: post.title }}
+        </a>
 
-        {% assign posts_by_year = regular_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
-
-        <div class="listing-archive">
-          <h2 class="listing-title">Posts</h2>
-
-          {% for year in posts_by_year %}
-            {% assign count = year.items | size %}
-
-            {% if year.name == current_year %}
-              <div class="year-group current-year">
-                <h3>
-                  <span class="year-label">
-                    {{ year.name }} ({{ count }})
-                  </span>
-                </h3>
-
-                <ul class="post-list">
-                  {% for post in year.items %}
-                    <li>
-                      <a href="{{ post.url }}">
-                        {{ post.display_title | default: post.title }}
-                      </a>
-
-                      <div class="post-date">
-                        {{ post.date | date: "%m/%d/%y" }}
-                      </div>
-                    </li>
-                  {% endfor %}
-                </ul>
-              </div>
-
-            {% else %}
-              <details class="year-group">
-                <summary>
-                  <span class="year-label">
-                    {{ year.name }} ({{ count }})
-                  </span>
-                </summary>
-
-                <ul class="post-list">
-                  {% for post in year.items %}
-                    <li>
-                      <a href="{{ post.url }}">
-                        {{ post.display_title | default: post.title }}
-                      </a>
-
-                      <div class="post-date">
-                        {{ post.date | date: "%m/%d/%y" }}
-                      </div>
-                    </li>
-                  {% endfor %}
-                </ul>
-              </details>
-            {% endif %}
-          {% endfor %}
+        <div class="post-date">
+          {{ post.date | date: "%m/%d/%y" }}
         </div>
+      </li>
+    {% endfor %}
+  </ul>
+</div>
 
-        {% if creative_posts.size > 0 %}
-          <div class="secondary-listing">
-            <h2 class="secondary-listing-title">Creative Writing</h2>
+{% if creative_posts.size > 0 %}
+  <div class="secondary-listing">
+    <h2 class="listing-title">Creative Writing</h2>
 
-            <div class="listing-card-grid">
+    <ul class="post-list">
+      {% for post in creative_posts %}
+        <li>
+          {% if creative_writing_locked %}
+            <a class="locked-post" aria-disabled="true">
+              {{ post.display_title | default: post.title }}
+            </a>
+          {% else %}
+            <a href="{{ post.url }}">
+              {{ post.display_title | default: post.title }}
+            </a>
+          {% endif %}
 
-              {% for post in creative_posts %}
-
-                {% assign card_number = forloop.index0 | modulo: 8 | plus: 1 %}
-
-                {% if creative_writing_locked %}
-                  <div class="listing-card creative-card creative-card-{{ card_number }} locked">
-
-                    <div class="listing-card-content">
-
-                      <h3 class="listing-card-title">
-                        {{ post.display_title | default: post.title }}
-                      </h3>
-
-                      <div class="listing-card-date">
-                        {{ post.date | date: "%m/%d/%y" }}
-                      </div>
-
-                    </div>
-
-                  </div>
-                {% else %}
-                  <a class="listing-card creative-card creative-card-{{ card_number }}" href="{{ post.url }}">
-
-                    <div class="listing-card-content">
-
-                      <h3 class="listing-card-title">
-                        {{ post.display_title | default: post.title }}
-                      </h3>
-
-                      <div class="listing-card-date">
-                        {{ post.date | date: "%m/%d/%y" }}
-                      </div>
-
-                    </div>
-
-                  </a>
-                {% endif %}
-
-              {% endfor %}
-
-            </div>
+          <div class="post-date">
+            {{ post.date | date: "%m/%d/%y" }}
           </div>
-        {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+{% endif %}
 
       </div>
     </div>
