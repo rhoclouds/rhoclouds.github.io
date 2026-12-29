@@ -1,63 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <link rel="icon" href="/icons/blazePowder16x16.png" type="image/png">
-    <link rel="icon" href="/icons/blazePowder32x32.png" type="image/png">
-    <link rel="icon" href="/icons/blazePowder512x512.png" type="image/png">
-    <link rel="icon" href="/icons/blazePowder192x192.png" type="image/png">
-    <link rel="icon" href="/icons/blazePowderAppleTouchIcon.png" type="image/png">
-    <link rel="icon" href="/icons/blazePowder.ico" type="image/x-icon">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>projects - rhoclouds</title>
-    <meta name="description" content="my collection of STEM notes, technical guides, and recent engineering projects">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/static-styles.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/listings.css">
+  <link rel="icon" href="/icons/blazePowder16x16.png" type="image/png">
+  <link rel="icon" href="/icons/blazePowder32x32.png" type="image/png">
+  <link rel="icon" href="/icons/blazePowder512x512.png" type="image/png">
+  <link rel="icon" href="/icons/blazePowder192x192.png" type="image/png">
+  <link rel="icon" href="/icons/blazePowderAppleTouchIcon.png" type="image/png">
+  <link rel="icon" href="/icons/blazePowder.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>projects - rhoclouds</title>
+  <meta name="description" content="my collection of STEM notes, technical guides, and recent engineering projects">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/css/static-styles.css">
+  <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/listings.css">
 
-<style>
+  <style>
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 0;
+    }
 
-.wrapper {
-  display: flex;
-  flex-direction: column;
-  padding-bottom: 0;
-}
+    .content {
+      flex: 1;
+    }
 
-.content {
-  flex: 1;
-}
+    .container {
+      width: 80%;
+      max-width: 1000px;
+      margin-bottom: 4rem;
+      gap: 3rem;
+    }
 
-.container {
-  width: 80%;
-  max-width: 1000px;
-  margin-bottom: 4rem;
-  gap: 3rem;
-}
+    .projects-section {
+      width: 100%;
+    }
 
-.projects-section {
-  width: 100%;
-}
+    .projects-title {
+      margin: 0 0 20px;
 
-.projects-title {
-  margin: 0 0 20px;
+      padding-bottom: 10px;
 
-  padding-bottom: 10px;
+      font-size: 1.65rem;
+      font-weight: 400;
 
-  font-size: 1.65rem;
-  font-weight: 400;
+      border-bottom: 1px solid rgba(49, 45, 61, .16);
+    }
 
-  border-bottom: 1px solid rgba(49,45,61,.16);
-}
-
-  @media (max-width: 640px) {
-  .container {
-    width: 92%;
-  }
-}
-</style>
+    @media (max-width: 640px) {
+      .container {
+        width: 92%;
+      }
+    }
+  </style>
 
 </head>
 
@@ -81,23 +82,21 @@
 
           <ul class="post-list">
 
-            <!-- <li>
-              <a href="/projects/heat-transfer.pdf" target="_blank" rel="noopener noreferrer">Heat Transfer (WIP)</a>
-              <div class="post-date todays-date"></div>
-            </li> -->
-
             <li>
-              <a href="/projects/linear-algebra.pdf" target="_blank" rel="noopener noreferrer">Introduction to Linear Algebra</a>
+              <a href="/projects/linear-algebra.pdf" target="_blank" rel="noopener noreferrer">Introduction to Linear
+                Algebra</a>
               <div class="post-date">07/26/26</div>
             </li>
 
             <li>
-              <a href="/projects/multivariable-calculus.pdf" target="_blank" rel="noopener noreferrer">Multivariable Calculus</a>
+              <a href="/projects/multivariable-calculus.pdf" target="_blank" rel="noopener noreferrer">Multivariable
+                Calculus</a>
               <div class="post-date">07/25/25</div>
             </li>
 
             <li>
-              <a href="/projects/matlab-numerical-methods.html">Applied Numerical Methods in MATLAB Part 1: Introduction to Numerical Methods</a>
+              <a href="/projects/matlab-numerical-methods.html">Applied Numerical Methods in MATLAB Part 1: Introduction
+                to Numerical Methods</a>
               <div class="post-date">07/01/25</div>
             </li>
 
@@ -112,39 +111,24 @@
         <div class="projects-section">
           <h2 class="projects-title">Engineering Projects</h2>
 
-          <div class="project-card-grid">
+          <ul class="post-list">
 
-            <a class="project-card" href="/projects/me193e-final-project.pdf" target="_blank" rel="noopener noreferrer">
+            <li>
+              <div class="post-info">
+                <a href="/projects/me193e-final-project.pdf" target="_blank" rel="noopener noreferrer">
+                  Data Center Coupled with Thermal Energy Storage
+                </a>
 
-              <div class="project-card-image-wrap">
-
-                <img
-                  class="project-card-image contain"
-                  src="/project-assets/engineering-project-media/data-center-tes.png"
-                  alt="TES-adjusted chiller load compared with baseline"
-                >
-
+                <p class="post-description">
+                  Developed and optimized a dynamic data center cooling model with thermal energy storage in Python to
+                  reduce peak chiller load
+                </p>
               </div>
 
-              <div class="project-card-content"> 
- 
-                <h3 class="project-card-title"> 
-                  Data Center Coupled with Thermal Energy Storage 
-                </h3> 
- 
-                <div class="project-card-date">
-                  05/08/26
-                </div>
- 
-                <p class="project-card-description"> 
-                  Developed and optimized a dynamic data center cooling model with thermal energy storage in Python to reduce peak chiller load 
-                </p> 
- 
-              </div>
+              <div class="post-date">05/08/26</div>
+            </li>
 
-            </a>
-
-          </div>
+          </ul>
         </div>
 
       </div>
@@ -152,17 +136,18 @@
 
   </div>
 
-<script>
-  document.querySelectorAll('.todays-date').forEach(el => {
-    const today = new Date();
+  <script>
+    document.querySelectorAll('.todays-date').forEach(el => {
+      const today = new Date();
 
-    const month = String(today.getMonth() + 1).padStart(2, '0');
-    const day = String(today.getDate()).padStart(2, '0');
-    const year = String(today.getFullYear()).slice(-2);
+      const month = String(today.getMonth() + 1).padStart(2, '0');
+      const day = String(today.getDate()).padStart(2, '0');
+      const year = String(today.getFullYear()).slice(-2);
 
-    el.textContent = `${month}/${day}/${year}`;
-  });
-</script>
+      el.textContent = `${month}/${day}/${year}`;
+    });
+  </script>
 
 </body>
+
 </html>
