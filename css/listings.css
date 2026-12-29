@@ -382,9 +382,7 @@
   justify-content: space-between;
   align-items: baseline;
 
-  padding: 16px 0;
-
-  border-bottom: 1px solid rgba(49,45,61,.08);
+  padding: 10px 0;
 }
 
 .post-list a {
@@ -494,7 +492,7 @@
 
     gap: 5px;
 
-    padding: 14px 0;
+    padding: 10px 0;
   }
 
   .post-list a {
