@@ -3,7 +3,7 @@ layout: post
 title: "On The Odyssey as an Adaptation and Nolan’s Filmography"
 display_title: "On <i>The Odyssey</i> as an Adaptation and Nolan’s Filmography"
 date: 2026-12-29
-published: false
+published: true
 ---
 
 <div class="post-subheader">
