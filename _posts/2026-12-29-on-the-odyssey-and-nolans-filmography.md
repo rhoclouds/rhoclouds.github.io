@@ -12,7 +12,7 @@ We all love flawed brilliance
 
 <div class="image-block">
   <div class="image-wrapper">
-    <img src="/blog-media/odyssey-sea.webp" alt="Odysseus’ ship isolated on the open sea">
+    <img src="/blog-media/odyssey-sea.jpg" alt="Odysseus’ ship isolated on the open sea">
     <div class="image-caption">
       Odysseus’ ship on the wine-dark sea in <i>The Odyssey</i> (2026). Image credits: © Universal Pictures.
     </div>
@@ -60,7 +60,7 @@ To craft these iconic scenes that manifest themselves in the stories we see toda
 
 <div class="image-block">
   <div class="image-wrapper">
-    <img src="/blog-media/sirens.webp" alt="Odysseus tormented by the song of the Sirens">
+    <img src="/blog-media/sirens.jpg" alt="Odysseus tormented by the song of the Sirens">
     <div class="image-caption">
       Matt Damon as Odysseus encountering the Sirens in <i>The Odyssey</i> (2026). Image credits: © Universal Pictures.
     </div>
