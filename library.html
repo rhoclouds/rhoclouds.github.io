@@ -13,6 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/static-styles.css">
     <link rel="stylesheet" href="/css/nav.css">
+    <link rel="stylesheet" href="/css/listings.css">
 
 <style>
   .container {
@@ -28,19 +29,8 @@
     container-type: inline-size;
   }
 
-  .book-section-header {
-    border-bottom: 1px solid #d5c9b7;
-    padding-bottom: 0.5rem;
+  .library-section > .listing-title {
     margin-bottom: 1rem;
-  }
-
-  .book-section-label {
-    margin: 0;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.4rem;
-    font-weight: 400;
-    line-height: 1.3;
-    color: #66513f;
   }
 
   .book-grid {
@@ -118,10 +108,6 @@
       gap: 2rem;
     }
 
-    .book-section-label {
-      font-size: 1.2rem;
-    }
-
     .book-grid {
       --columns: 3;
       --book-gap: 12px;
@@ -157,10 +143,8 @@
       <div class="container">
 
         <div class="library-section">
-          <div class="book-section-header">
-            <h2 class="book-section-label">21st century novels</h2>
-          </div>
-          <div class="book-grid shelf-1">
+          <h2 class="listing-title">21st Century Novels</h2>
+          <div class="book-grid">
             <div class="book"><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg" alt="Placeholder"></div>
             <div class="book"><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg" alt="Placeholder"></div>
             <div class="book"><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg" alt="Placeholder"></div>
@@ -170,10 +154,8 @@
         </div>
 
         <div class="library-section">
-          <div class="book-section-header">
-            <h2 class="book-section-label">favorites</h2>
-          </div>
-          <div class="book-grid shelf-2">
+          <h2 class="listing-title">Favorites</h2>
+          <div class="book-grid">
             <div class="book"><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg" alt="Placeholder"></div>
             <div class="book"><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg" alt="Placeholder"></div>
             <div class="book"><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg" alt="Placeholder"></div>
