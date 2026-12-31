@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "On The Odyssey as an Adaptation and Nolan’s Filmography"
-display_title: "On <i>The Odyssey</i> as an Adaptation and Nolan’s Filmography"
+title: On The Odyssey as an Adaptation and Nolan’s Filmography
+display_title: On <em>The Odyssey</em> as an Adaptation and Nolan’s Filmography
 date: 2026-12-29
 published: true
 ---
